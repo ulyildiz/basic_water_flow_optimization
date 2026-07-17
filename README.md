@@ -1,6 +1,6 @@
 # basic_water_flow_optimization
 
-Homework for **ME 212 – Strength of Materials**, Gebze Teknik University: a constrained optimization script that finds the trapezoidal open-channel cross-section that maximizes the hydraulic radius for a fixed flow area, using `scipy.optimize`.
+Homework for **ME 212 – Strength of Materials**, Gebze Technical University: a constrained optimization script that finds the trapezoidal open-channel cross-section that maximizes the hydraulic radius for a fixed flow area, using `scipy.optimize`.
 
 ## Problem
 
